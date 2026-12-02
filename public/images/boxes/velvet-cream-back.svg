@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 480">
+    <defs>
+      <radialGradient id="cushion-velvet-cream" cx="50%" cy="42%" r="60%">
+        <stop offset="0%" stop-color="#fdf9f3"/>
+        <stop offset="100%" stop-color="#e9dccb"/>
+      </radialGradient>
+      <linearGradient id="trim-velvet-cream" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#f7e3ba"/>
+        <stop offset="50%" stop-color="#c5934f"/>
+        <stop offset="100%" stop-color="#8b5e26"/>
+      </linearGradient>
+      <filter id="boxShadow-velvet-cream" x="-15%" y="-15%" width="130%" height="135%">
+        <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#190c12" flood-opacity="0.32"/>
+      </filter>
+    </defs>
+    <g filter="url(#boxShadow-velvet-cream)">
+      <rect x="38" y="34" width="364" height="404" rx="44" fill="#e9dccb" stroke="url(#trim-velvet-cream)" stroke-width="3"/>
+      <rect x="54" y="50" width="332" height="372" rx="34" fill="url(#cushion-velvet-cream)" stroke="url(#trim-velvet-cream)" stroke-width="1.2" stroke-opacity="0.65"/>
+      <text x="220" y="94" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="5" fill="#c5934f" opacity="0.85">LỤA ATELIER</text>
+    </g>
+  </svg>

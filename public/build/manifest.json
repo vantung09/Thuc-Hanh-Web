@@ -1,0 +1,29 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-FPMZf93Q.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/app.jsx": {
+    "file": "assets/app-BERL4ESJ.js",
+    "name": "app",
+    "src": "resources/js/app.jsx",
+    "isEntry": true,
+    "dynamicImports": [
+      "resources/js/components/PearlSculpture3D.jsx"
+    ]
+  },
+  "resources/js/components/PearlSculpture3D.jsx": {
+    "file": "assets/PearlSculpture3D-B8GJ0zWz.js",
+    "name": "PearlSculpture3D",
+    "src": "resources/js/components/PearlSculpture3D.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  }
+}
